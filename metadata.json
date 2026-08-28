@@ -1,0 +1,7 @@
+{
+  "name": "CBSE Mock Test Master (Class 1-10)",
+  "description": "Comprehensive CBSE mock test platform for students from Class 1 to 10 across all subjects with chapter-wise practice, timed full-length exams, AI test generator, doubt solver, and performance analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
